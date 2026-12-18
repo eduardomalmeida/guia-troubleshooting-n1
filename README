@@ -1,16 +1,15 @@
-# Guia de Troubleshooting N1 (Runbook)
+# guia-troubleshooting-n1
 
-Base de conhecimento operacional voltada para triagem, diagnóstico inicial, registro de chamados e escalonamento com evidências no escopo de **Suporte Técnico N1 / Service Desk**.
+Runbook público de referência para **Suporte Técnico N1 / Service Desk**, focado em triagem estruturada, coleta de evidências, padronização de registros e escalonamento responsável para N2.
 
-## O que este repositório contém
-- `00_REGRAS_E_MAPA/`: classificação de chamados, prioridade, SLA, LGPD e limites de alçada N1.
-- `01_RESPOSTAS_PRONTAS/`: scripts de abertura, solicitação de acesso remoto, retorno de prazo e fechamento.
-- `02_COMO_RESOLVER_PROBLEMAS/`: checklists de rede/DNS, lentidão, login/MFA, apps, impressão, Outlook/Teams, Windows Update, triagem AD e nuvem.
-- `03_MODELOS_DE_REGISTRO/`: templates de chamado, sessão AnyDesk, passagem de turno e escalonamento para N2.
-- `04_COMANDOS_E_FERRAMENTAS/`: referência rápida de CMD, PowerShell, AnyDesk e fluxos ITSM.
-- `05_ESTUDOS_E_ERROS_REAIS/`: casos simulados e testes de laboratório sanitizados.
+## Estrutura da base
+- **Regras e escopo:** classificação de chamados, prioridade, SLA, LGPD e limites de atuação N1.
+- **Comunicação e registro:** separação entre resposta ao usuário, nota técnica e passagem de turno.
+- **Diagnóstico inicial:** checklists de uso geral para conectividade, estação, autenticação, colaboração e periféricos.
+- **Ferramentas e evidências:** apoio operacional para acesso remoto e documentação objetiva.
+- **Casos sanitizados:** exemplos anonimizados para demonstrar critério de decisão e escalonamento.
 
-## Escopo e limites
-- **Foco:** diagnóstico N1, coleta de evidências e escalonamento estruturado.
-- **Fora do escopo:** administração de Domain Controller, alteração de GPO/IAM em produção ou infraestrutura avançada.
-- **Sanitização:** todos os cenários, hostnames, IPs e chamados são fictícios ou anonimizados; sem credenciais, tokens ou dados pessoais.
+## Uso operacional e limites
+- Material estruturado a partir de estudo, laboratório e prática operacional sanitizada; **não** substitui documentação proprietária nem representa histórico de produção de terceiros.
+- Fora do escopo: administração de Domain Controller, alterações de GPO/IAM em produção ou desenho avançado de infraestrutura.
+- Todos os exemplos usam dados fictícios ou anonimizados, sem credenciais, tokens ou informações pessoais.

@@ -1,0 +1,16 @@
+# Guia de Troubleshooting N1 (Runbook)
+
+Base de conhecimento operacional voltada para triagem, diagnóstico inicial, registro de chamados e escalonamento com evidências no escopo de **Suporte Técnico N1 / Service Desk**.
+
+## O que este repositório contém
+- `00_REGRAS_E_MAPA/`: classificação de chamados, prioridade, SLA, LGPD e limites de alçada N1.
+- `01_RESPOSTAS_PRONTAS/`: scripts de abertura, solicitação de acesso remoto, retorno de prazo e fechamento.
+- `02_COMO_RESOLVER_PROBLEMAS/`: checklists de rede/DNS, lentidão, login/MFA, apps, impressão, Outlook/Teams, Windows Update, triagem AD e nuvem.
+- `03_MODELOS_DE_REGISTRO/`: templates de chamado, sessão AnyDesk, passagem de turno e escalonamento para N2.
+- `04_COMANDOS_E_FERRAMENTAS/`: referência rápida de CMD, PowerShell, AnyDesk e fluxos ITSM.
+- `05_ESTUDOS_E_ERROS_REAIS/`: casos simulados e testes de laboratório sanitizados.
+
+## Escopo e limites
+- **Foco:** diagnóstico N1, coleta de evidências e escalonamento estruturado.
+- **Fora do escopo:** administração de Domain Controller, alteração de GPO/IAM em produção ou infraestrutura avançada.
+- **Sanitização:** todos os cenários, hostnames, IPs e chamados são fictícios ou anonimizados; sem credenciais, tokens ou dados pessoais.

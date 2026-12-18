@@ -1,0 +1,13 @@
+# Arquivos locais / consolidados
+Base_Conhecimento.txt
+KB_Suporte_N1_Remoto_COMPLETA.txt
+*.tmp
+*.bak
+*.log
+
+# Sistema operacional e editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

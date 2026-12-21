@@ -1,15 +1,25 @@
-﻿# Modelos de Registro e Escalonamento
+# Modelos de Registro e Escalonamento
 
-## Nota interna
-- **Sintoma:** [descricao objetiva]
-- **Escopo:** [1 usuario / setor / todos]
-- **Testes N1:** [o que foi validado]
-- **Resultado:** [evidencia / erro exato]
-- **Proximo passo:** [resolvido / aguardando / N2]
+## Resposta ao usuário (comunicação externa)
+- **Abertura / prazo:** "Recebi seu chamado sobre [resumo]. Vou [ação inicial] e retorno até [horário]."
+- **Confirmação:** "Realizei [ação]. Pode testar e confirmar se voltou ao normal?"
+
+## Nota interna (registro técnico)
+- **Sintoma:** [descrição objetiva]
+- **Escopo:** [1 usuário / setor / todos]
+- **Testes N1:** [comandos e resultados]
+- **Resultado:** [evidência / erro exato]
+- **Próximo passo:** [resolvido / aguardando usuário / N2]
+
+## Registro de sessão remota (AnyDesk)
+- **Chamado / Hostname:** [ID do chamado / PC]
+- **Autorização:** [quem autorizou / aceite na tela]
+- **Início / Fim:** [horários]
+- **Ações e revogação:** [o que foi feito / sessão encerrada às HH:MM]
 
 ## Escalonamento N2
-- **Resumo:** [1-2 linhas]
-- **Impacto / Urgencia:** [baixo / medio / alto]
-- **Testes ja feitos (N1):** [lista curta]
-- **Evidencias:** [print, saida de comando, horario]
-- **Motivo:** [fora da alcada N1]
+- **Resumo:** [1–2 linhas]
+- **Impacto / Urgência:** [baixo / médio / alto / P1–P4]
+- **Testes já feitos (N1):** [lista curta]
+- **Evidências:** [print, saída de comando, horário]
+- **Motivo:** [fora da alçada N1]
